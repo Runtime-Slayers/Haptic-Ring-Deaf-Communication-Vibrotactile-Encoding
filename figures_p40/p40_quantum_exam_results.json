@@ -1,0 +1,27 @@
+{
+  "nist_beacon_pulse": 1686546,
+  "nist_period_s": 60.0,
+  "source": "beacon.nist.gov/beacon/2.0",
+  "n_random_bytes": 64,
+  "chi2_stat": 4.75,
+  "chi2_p": 0.6904410406908189,
+  "uniform": true,
+  "gini_traditional": 0.07000000000000006,
+  "gini_quantum": 0.13375000000000004,
+  "ks_stat": 0.05,
+  "benchmarks": {
+    "Pseudo-RNG (Mersenne)": {
+      "gini": 0.024
+    },
+    "NIST Beacon (this work)": {
+      "gini": 0.13375000000000004
+    },
+    "ANU QRNG": {
+      "gini": 0.007
+    },
+    "IBM Quantum (2023)": {
+      "gini": 0.005
+    }
+  },
+  "status": "COMPLETE"
+}
