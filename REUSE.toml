@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Haptic-Ring-Deaf-Communication-Vibrotactile-Encoding"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Haptic-Ring-Deaf-Communication-Vibrotactile-Encoding)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Haptic-Ring-Deaf-Communication-Vibrotactile-Encoding"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
